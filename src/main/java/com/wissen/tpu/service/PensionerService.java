@@ -279,6 +279,7 @@ public class PensionerService {
 			map.put("applicationNumber", applicationNumber);
 			entity.setApplicationNumber(applicationNumber);
 			entity.setPanNo(entity.getPanNo());
+			entity.setRe_marriage(request.getRe_marriage());
 		} else {
 			logger.warn("Photo match for Pensioner ID: " + request.getPensionerId() + " is less than 50%: " + matchScore
 					+ "%");
@@ -469,6 +470,7 @@ public class PensionerService {
 				map.put("referenceNo", AlreadyAvailable.getApplicationNumber());
 				map.put("status", statusResponse.getStatus());
 				map.put("pensionerId", statusResponse.getPensionerId());
+				map.put("re_marriage", AlreadyAvailable.getRe_marriage());
 
 			}
 		} else {

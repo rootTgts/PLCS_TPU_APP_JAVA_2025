@@ -15,6 +15,7 @@ public class PensinorRegRequest {
 	private String mobileNo;
 	private String aadhaarNumber;
 	private String depCode;
+	private String re_marriage;
 
 	public String getRequestId() {
 		return requestId;
@@ -79,12 +80,18 @@ public class PensinorRegRequest {
 	public void setDepCode(String depCode) {
 		this.depCode = depCode;
 	}
+	public String getRe_marriage() {
+		return re_marriage;
+	}
 
+	public void setRe_marriage(String re_marriage) {
+		this.re_marriage = re_marriage;
+	}
 	@Override
 	public String toString() {
 		return "PensinorRegRequest [requestId=" + requestId + ", ppoNo=" + ppoNo + ", pensionerId=" + pensionerId
 				+ ", inputPhoto=" + inputPhoto + ", dgStatus=" + dgStatus + ", mobileNo=" + mobileNo
-				+ ", aadhaarNumber=" + aadhaarNumber + ", depCode=" + depCode + "]";
+				+ ", aadhaarNumber=" + aadhaarNumber + ", depCode=" + depCode + ", re_marriage=" + re_marriage + "]";
 	}
 
 }

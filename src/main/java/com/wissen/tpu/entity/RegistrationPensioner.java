@@ -81,7 +81,10 @@ public class RegistrationPensioner {
 	
 	@Column(name = "approver_remark")
 	private String approverRemark;
-
+	
+	@Column(name = "re_marriage")
+	private String re_marriage;
+	
 	@CreationTimestamp
 	@Column(name = "created_time", nullable = false, updatable = false)
 	private LocalDateTime createdTime;
@@ -289,6 +292,15 @@ public class RegistrationPensioner {
 	public void setStage(String stage) {
 		this.stage = stage;
 	}
+	
+	
+	public String getRe_marriage() {
+		return re_marriage;
+	}
+
+	public void setRe_marriage(String re_marriage) {
+		this.re_marriage = re_marriage;
+	}
 
 	@Override
 	public String toString() {
@@ -297,7 +309,7 @@ public class RegistrationPensioner {
 				+ ", pensionerBankNo=" + pensionerBankNo + ", inputPhotoUUID=" + inputPhotoUUID + ", aadhaarNumber="
 				+ aadhaarNumber + ", photoMatchScore=" + photoMatchScore + ", dgStatus=" + dgStatus
 				+ ", photoMatchStatus=" + photoMatchStatus + ", status=" + status + ", mobileNo=" + mobileNo
-				+ ", depCode=" + depCode + ", department=" + department + ", stage=" + stage + ", applicationNumber="
+				+ ", depCode=" + depCode + ", department=" + department + ", stage=" + stage + ", re_marriage=" + re_marriage + ", applicationNumber="
 				+ applicationNumber + ", verifierStatus=" + verifierStatus + ", approverStatus=" + approverStatus
 				+ ", createdTime=" + createdTime + ", modifiedDate=" + modifiedDate + ", getVerifierStatus()="
 				+ getVerifierStatus() + ", getApproverStatus()=" + getApproverStatus() + ", getPhotoMatchScore()="
